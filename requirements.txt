@@ -1,0 +1,10 @@
+# MATLAB dependencies (documentation, not a pip requirements file)
+MATLAB R2016b or later
+# Minimum stated in source headers; not runtime-tested.
+# Additional MathWorks toolboxes: none identified by static inspection.
+# External libraries or input files: none identified.
+# Base MATLAB: meshgrid, interp1, circshift, conv2, rng, randi, corrcoef,
+# mean, std, norm, table, writetable, save, figure, imagesc, subplot, print.
+# Local functions are included in the four MC scripts.
+# Writable output directory and graphics support required for exports.
+# Run check_dependencies.m in MATLAB to verify installed product dependencies.
